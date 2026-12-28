@@ -1,0 +1,31 @@
+.shelf-nav {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .5em 1.25em;
+  margin: 1em 0 2em;
+  font-size: .9em;
+}
+.shelf-nav a { border: none; }
+.shelf-nav [aria-current] { font-weight: bold; border-bottom: 2px solid currentColor; }
+.shelf-item.has-cover {
+  display: grid;
+  grid-template-columns: clamp(66px, 17%, 110px) minmax(0, 1fr);
+  gap: 1.2em;
+}
+.shelf-item {
+  padding: 1.4em 0;
+  border-top: 1px solid #8884;
+  font-size: .92em;
+  line-height: 1.75;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.shelf-item .shelf-cover { border: 0; align-self: start; }
+.shelf-cover img { width: 100%; margin: 0; border-radius: 3px; }
+.shelf-title { font-weight: bold; font-size: 1.1em; border: 0; }
+.shelf-meta, .shelf-item time { font-size: .85em; opacity: .8; }
+.shelf-meta { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.shelf-stars { color: #cc8418; letter-spacing: .08em; margin-left: .4em; }
+.shelf-item p { margin: .55em 0 0; white-space: pre-line; }
