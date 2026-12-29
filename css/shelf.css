@@ -23,7 +23,15 @@
   overflow-wrap: anywhere;
 }
 .shelf-item .shelf-cover { border: 0; align-self: start; }
-.shelf-cover img { width: 100%; margin: 0; border-radius: 3px; }
+.shelf-cover img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  margin: 0;
+  border-radius: 3px;
+  background: #8882;
+}
 .shelf-title { font-weight: bold; font-size: 1.1em; border: 0; }
 .shelf-meta, .shelf-item time { font-size: .85em; opacity: .8; }
 .shelf-meta { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }

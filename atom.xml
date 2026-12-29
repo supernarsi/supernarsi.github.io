@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <author>
+    <name>Narsi</name>
+  </author>
+  <generator uri="https://hexo.io/">Hexo</generator>
+  <id>https://narsi.themars.top/</id>
+  <link href="https://narsi.themars.top/" rel="alternate"/>
+  <link href="https://narsi.themars.top/atom.xml" rel="self"/>
+  <rights>All rights reserved 2026, Narsi</rights>
+  <subtitle>叹隙中驹，石中火，梦中身</subtitle>
+  <title>Narsi</title>
+  <updated>2026-01-21T16:00:00.000Z</updated>
+  <entry>
+    <author>
+      <name>Narsi</name>
+    </author>
+    <category term="哲学" scheme="https://narsi.themars.top/categories/%E5%93%B2%E5%AD%A6/"/>
+    <category term="自由意志" scheme="https://narsi.themars.top/tags/%E8%87%AA%E7%94%B1%E6%84%8F%E5%BF%97/"/>
+    <category term="决定论" scheme="https://narsi.themars.top/tags/%E5%86%B3%E5%AE%9A%E8%AE%BA/"/>
+    <id>https://narsi.themars.top/2026/01/22/embedded-freedom/</id>
+    <link href="https://narsi.themars.top/2026/01/22/embedded-freedom/"/>
+    <published>2026-01-21T16:00:00.000Z</published>
+    <summary>本文围绕一个直觉性但具有理论潜力的立场展开：宇宙在整体上可能是决定论的，未来在时空结构中已被确定，但任何主体或工具在原理上都无法计算或预测这一未来；因此，自由意志并非来自对因果的“逃逸”，而是来自主体在其坐标系内对不可知未来的嵌入式运作。本文将这一立场称为“嵌入式自由”（Embedded Freedom）。文章首先澄清问题域，其次形式化该世界观的核心假设，再与传统宿命论、相容论与非相容论进行比较，最后分析其科学基础、哲学意义与潜在漏洞。</summary>
+    <title>嵌入式自由：决定论宇宙中的主体与自由意志</title>
+    <updated>2026-01-21T16:00:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Narsi</name>
+    </author>
+    <category term="书评" scheme="https://narsi.themars.top/categories/%E4%B9%A6%E8%AF%84/"/>
+    <category term="书评" scheme="https://narsi.themars.top/tags/%E4%B9%A6%E8%AF%84/"/>
+    <id>https://narsi.themars.top/2026/01/19/repo-yannv/</id>
+    <link href="https://narsi.themars.top/2026/01/19/repo-yannv/"/>
+    <published>2026-01-18T16:00:00.000Z</published>
+    <summary>我把自己零散的读书笔记和一些思考丢给 ChatGPT，让它帮我整理归纳，最后的成果还蛮让我意外，不仅帮我理清了一些思路，甚至更感到了一些自己的「嘴笨」，不如就把 AI 的工作成果粘贴过来。另外一句题外的感悟，如今的科技时代，AI 不失为一个有效的辅读手段。</summary>
+    <title>《厌女》读书笔记</title>
+    <updated>2026-01-18T16:00:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Narsi</name>
+    </author>
+    <category term="书评" scheme="https://narsi.themars.top/categories/%E4%B9%A6%E8%AF%84/"/>
+    <category term="书评" scheme="https://narsi.themars.top/tags/%E4%B9%A6%E8%AF%84/"/>
+    <id>https://narsi.themars.top/2021/03/10/repo-aosiweixin/</id>
+    <link href="https://narsi.themars.top/2021/03/10/repo-aosiweixin/"/>
+    <published>2021-03-09T16:00:00.000Z</published>
+    <summary>《奥斯维辛》读书笔记。读的时候乱七八糟想了很多，很难三言两语准确描述回顾那段历史时的情绪。</summary>
+    <title>一些感受</title>
+    <updated>2021-03-09T16:00:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Narsi</name>
+    </author>
+    <category term="书评" scheme="https://narsi.themars.top/categories/%E4%B9%A6%E8%AF%84/"/>
+    <category term="书评" scheme="https://narsi.themars.top/tags/%E4%B9%A6%E8%AF%84/"/>
+    <id>https://narsi.themars.top/2019/11/06/repo-qiuzhuangshandian/</id>
+    <link href="https://narsi.themars.top/2019/11/06/repo-qiuzhuangshandian/"/>
+    <published>2019-11-05T16:00:00.000Z</published>
+    <summary>《球状闪电》读书笔记。看完书的时候是凌晨两点多，恰巧那天是个雨夜，虽然没有电闪雷鸣，更没有出现可怕的球状闪电，但深夜的宁静和窗外的雨声相映，让人想起书中开篇时「我」的那个生日雨夜，不免产生一种恍惚感，好像两个世界重叠在了一起。</summary>
+    <title>宏宇宙中的微感受</title>
+    <updated>2019-11-05T16:00:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Narsi</name>
+    </author>
+    <category term="技术" scheme="https://narsi.themars.top/categories/%E6%8A%80%E6%9C%AF/"/>
+    <category term="PHP" scheme="https://narsi.themars.top/tags/PHP/"/>
+    <category term="Bloom Filter" scheme="https://narsi.themars.top/tags/Bloom-Filter/"/>
+    <id>https://narsi.themars.top/2018/03/14/bloom-filter/</id>
+    <link href="https://narsi.themars.top/2018/03/14/bloom-filter/"/>
+    <published>2018-03-13T16:00:00.000Z</published>
+    <summary>这段时间在看一些算法相关的知识，看到 Bloom Filter 时，想起以前做的新闻项目，为解决已读新闻的去重问题，曾用到了该算法，但有些细节比较模糊了，于是回顾了一下当时的解决思路，顺便总结整理了下当初考虑不足的地方，在此做个简单的笔记。</summary>
+    <title>基于 Bloom Filter 的新闻去重</title>
+    <updated>2018-03-13T16:00:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Narsi</name>
+    </author>
+    <category term="杂文" scheme="https://narsi.themars.top/categories/%E6%9D%82%E6%96%87/"/>
+    <id>https://narsi.themars.top/2017/01/03/Lao-Zhao/</id>
+    <link href="https://narsi.themars.top/2017/01/03/Lao-Zhao/"/>
+    <published>2017-01-02T16:00:00.000Z</published>
+    <summary>老赵开始搞艺术了。不是谁的外号，就是那个高雅的，好多人都想搞的艺术。我说支持，我给你两肋插刀。</summary>
+    <title>老赵</title>
+    <updated>2017-01-02T16:00:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Narsi</name>
+    </author>
+    <category term="书评" scheme="https://narsi.themars.top/categories/%E4%B9%A6%E8%AF%84/"/>
+    <category term="书评" scheme="https://narsi.themars.top/tags/%E4%B9%A6%E8%AF%84/"/>
+    <id>https://narsi.themars.top/2016/11/12/repo-sanguoshihua/</id>
+    <link href="https://narsi.themars.top/2016/11/12/repo-sanguoshihua/"/>
+    <published>2016-11-11T16:00:00.000Z</published>
+    <summary>吕思勉先生可算是历史类书籍的「票房保证」了。依托深厚的历史功底和一流的论述能力，即使一些枯燥乏味的历史吕老也能「妙笔生花」，何况三国这一世人耳熟能详，也是最受各类文化、影视、娱乐作品最喜爱的热门题材。</summary>
+    <title>《三国史话》读书笔记</title>
+    <updated>2016-11-11T16:00:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Narsi</name>
+    </author>
+    <category term="书评" scheme="https://narsi.themars.top/categories/%E4%B9%A6%E8%AF%84/"/>
+    <category term="书评" scheme="https://narsi.themars.top/tags/%E4%B9%A6%E8%AF%84/"/>
+    <id>https://narsi.themars.top/2015/06/08/repo-jijianouzhoushi/</id>
+    <link href="https://narsi.themars.top/2015/06/08/repo-jijianouzhoushi/"/>
+    <published>2015-06-07T16:00:00.000Z</published>
+    <summary>《极简欧洲史》读书笔记。一本简明扼要，通俗易懂的欧洲史入门级读物。通过三大元素——古希腊、罗马文化，基督教，日耳曼蛮族之间的关系和发展来引出整个古代、近代欧洲史。</summary>
+    <title>《极简欧洲史》读书笔记</title>
+    <updated>2015-06-07T16:00:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Narsi</name>
+    </author>
+    <category term="书评" scheme="https://narsi.themars.top/categories/%E4%B9%A6%E8%AF%84/"/>
+    <category term="书评" scheme="https://narsi.themars.top/tags/%E4%B9%A6%E8%AF%84/"/>
+    <id>https://narsi.themars.top/2015/01/11/repo-jingesi/</id>
+    <link href="https://narsi.themars.top/2015/01/11/repo-jingesi/"/>
+    <published>2015-01-10T16:00:00.000Z</published>
+    <summary>《金阁寺》读书笔记。三岛由纪夫在这本书里将病态的美学发挥到了极致，在沟口眼中，金阁寺也好，有为子也好，鹤川也好，一切的美都成了敌对，如文中写的：「美的东西，对我来说，是怨敌。」</summary>
+    <title>《金阁寺》读书笔记</title>
+    <updated>2015-01-10T16:00:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Narsi</name>
+    </author>
+    <category term="书评" scheme="https://narsi.themars.top/categories/%E4%B9%A6%E8%AF%84/"/>
+    <category term="书评" scheme="https://narsi.themars.top/tags/%E4%B9%A6%E8%AF%84/"/>
+    <id>https://narsi.themars.top/2014/08/18/repo-luoyangqielanji/</id>
+    <link href="https://narsi.themars.top/2014/08/18/repo-luoyangqielanji/"/>
+    <published>2014-08-17T16:00:00.000Z</published>
+    <summary>《洛阳伽蓝记》读书笔记。全书通过寺庙展现了一幅北朝时洛阳的境况，从地理到建筑，从人物到风俗，甚至还包罗了民间传奇、志怪小说，内容十分精彩。《四库全书》将《洛阳伽蓝记》编入地理类，实则这是一部全面展现风俗文化的百科全书。</summary>
+    <title>《洛阳伽蓝记》读书笔记</title>
+    <updated>2014-08-17T16:00:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Narsi</name>
+    </author>
+    <category term="书评" scheme="https://narsi.themars.top/categories/%E4%B9%A6%E8%AF%84/"/>
+    <category term="书评" scheme="https://narsi.themars.top/tags/%E4%B9%A6%E8%AF%84/"/>
+    <id>https://narsi.themars.top/2014/08/09/repo-zhuifengzhengderen/</id>
+    <link href="https://narsi.themars.top/2014/08/09/repo-zhuifengzhengderen/"/>
+    <published>2014-08-08T16:00:00.000Z</published>
+    <summary>《追风筝的人》读书笔记。诚然这是一部很沉重的小说，苦难、救赎这类沉重的词语时刻贯穿这部小说始终。而它又不仅仅是沉重，于我而言，还有一种切实的责难在其中。</summary>
+    <title>《追风筝的人》读书笔记</title>
+    <updated>2014-08-08T16:00:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Narsi</name>
+    </author>
+    <category term="书评" scheme="https://narsi.themars.top/categories/%E4%B9%A6%E8%AF%84/"/>
+    <category term="书评" scheme="https://narsi.themars.top/tags/%E4%B9%A6%E8%AF%84/"/>
+    <id>https://narsi.themars.top/2014/08/05/repo-shaonianweitedefannao/</id>
+    <link href="https://narsi.themars.top/2014/08/05/repo-shaonianweitedefannao/"/>
+    <published>2014-08-04T16:00:00.000Z</published>
+    <summary>《少年维特的烦恼》读书笔记。读这本书的时候，感觉自己就像是维特一样，心里充满了各种烦恼和痛苦，虽然不至于想要自杀，但也确实有些难以承受的感觉。</summary>
+    <title>《少年维特的烦恼》读书笔记</title>
+    <updated>2014-08-04T16:00:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Narsi</name>
+    </author>
+    <category term="书评" scheme="https://narsi.themars.top/categories/%E4%B9%A6%E8%AF%84/"/>
+    <category term="书评" scheme="https://narsi.themars.top/tags/%E4%B9%A6%E8%AF%84/"/>
+    <id>https://narsi.themars.top/2014/07/25/repo-wuwei/</id>
+    <link href="https://narsi.themars.top/2014/07/25/repo-wuwei/"/>
+    <published>2014-07-24T16:00:00.000Z</published>
+    <summary>《五味》读书笔记。汪曾祺的这本《五味》，可谓精华，论文字的朴实之美，无出汪曾祺其右者，而汪曾祺最好的，又是散文、随笔一类小文。这本《五味》，可谓精华。</summary>
+    <title>《五味》读书笔记</title>
+    <updated>2014-07-24T16:00:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Narsi</name>
+    </author>
+    <category term="书评" scheme="https://narsi.themars.top/categories/%E4%B9%A6%E8%AF%84/"/>
+    <category term="书评" scheme="https://narsi.themars.top/tags/%E4%B9%A6%E8%AF%84/"/>
+    <id>https://narsi.themars.top/2014/07/22/repo-wanlishiwunian/</id>
+    <link href="https://narsi.themars.top/2014/07/22/repo-wanlishiwunian/"/>
+    <published>2014-07-21T16:00:00.000Z</published>
+    <summary>《万历十五年》读书笔记。一本简明扼要，通俗易懂的欧洲史入门级读物。通过三大元素——古希腊、罗马文化，基督教，日耳曼蛮族之间的关系和发展来引出整个古代、近代欧洲史。</summary>
+    <title>《万历十五年》读书笔记</title>
+    <updated>2014-07-21T16:00:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Narsi</name>
+    </author>
+    <category term="书评" scheme="https://narsi.themars.top/categories/%E4%B9%A6%E8%AF%84/"/>
+    <category term="书评" scheme="https://narsi.themars.top/tags/%E4%B9%A6%E8%AF%84/"/>
+    <id>https://narsi.themars.top/2014/06/19/repo-zhangjuzheng/</id>
+    <link href="https://narsi.themars.top/2014/06/19/repo-zhangjuzheng/"/>
+    <published>2014-06-18T16:00:00.000Z</published>
+    <summary>《张居正》读书笔记。说到底这是一部历史小说，在尊重历史的前提下作者进行了许多的演绎发挥，总体来说将张居正当权的这万历十年刻画得引人入胜。但若但从小说这个体裁上来讲，这部书总感觉少了些文学性。格局有了，故事也演绎得很好，可是少了些细活，文字读来总觉得干瘪瘪，没甚趣味。特别明显的地方，是张居正死后，新政突然被推翻，死后名节不保，这样令人唏嘘的情节，可读来却难让人十分动容。</summary>
+    <title>《张居正》读书笔记</title>
+    <updated>2014-06-18T16:00:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Narsi</name>
+    </author>
+    <category term="书评" scheme="https://narsi.themars.top/categories/%E4%B9%A6%E8%AF%84/"/>
+    <category term="书评" scheme="https://narsi.themars.top/tags/%E4%B9%A6%E8%AF%84/"/>
+    <id>https://narsi.themars.top/2014/05/28/repo-zhegelishitingkaopu/</id>
+    <link href="https://narsi.themars.top/2014/05/28/repo-zhegelishitingkaopu/"/>
+    <published>2014-05-27T16:00:00.000Z</published>
+    <summary>《这个历史挺靠谱》读书笔记。整本书通俗易懂，基本把整个中国古代史粗浅的梳理了一遍。当然语言上谈不上什么文学性，毕竟跟那些史书的专业性不同，这本书更多的只是用最通俗的方式给读者讲诉中国古代史的一些常识，可算是入门级历史书。</summary>
+    <title>《这个历史挺靠谱》读书笔记</title>
+    <updated>2014-05-27T16:00:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Narsi</name>
+    </author>
+    <category term="书评" scheme="https://narsi.themars.top/categories/%E4%B9%A6%E8%AF%84/"/>
+    <category term="书评" scheme="https://narsi.themars.top/tags/%E4%B9%A6%E8%AF%84/"/>
+    <id>https://narsi.themars.top/2014/05/22/repo-lixiangrensheng/</id>
+    <link href="https://narsi.themars.top/2014/05/22/repo-lixiangrensheng/"/>
+    <published>2014-05-21T16:00:00.000Z</published>
+    <summary>《理想人生》读书笔记。冯友兰的这本《理想人生》，虽然是一本哲学书籍，但内容却十分浅显，甚至有些幼稚了，感觉更像是一本启蒙读物了。冯的学说思想也没有什么新颖之处，甚至有些荒唐可笑了。</summary>
+    <title>《理想人生》读书笔记</title>
+    <updated>2014-05-21T16:00:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Narsi</name>
+    </author>
+    <category term="书评" scheme="https://narsi.themars.top/categories/%E4%B9%A6%E8%AF%84/"/>
+    <category term="书评" scheme="https://narsi.themars.top/tags/%E4%B9%A6%E8%AF%84/"/>
+    <id>https://narsi.themars.top/2014/05/19/repo-changhenge/</id>
+    <link href="https://narsi.themars.top/2014/05/19/repo-changhenge/"/>
+    <published>2014-05-18T16:00:00.000Z</published>
+    <summary>《长恨歌》读书笔记。王安忆的这部《长恨歌》，不喜欢。太过失望，读到不及一半时就快想要弃书，但老是惦记着茅盾文学的名头，心想终定不会只至此的，好歹耐着性子啃完，还是大失所望。</summary>
+    <title>《长恨歌》读书笔记</title>
+    <updated>2014-05-18T16:00:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Narsi</name>
+    </author>
+    <category term="书评" scheme="https://narsi.themars.top/categories/%E4%B9%A6%E8%AF%84/"/>
+    <category term="书评" scheme="https://narsi.themars.top/tags/%E4%B9%A6%E8%AF%84/"/>
+    <id>https://narsi.themars.top/2014/05/14/repo-sudongpozhuan/</id>
+    <link href="https://narsi.themars.top/2014/05/14/repo-sudongpozhuan/"/>
+    <published>2014-05-13T16:00:00.000Z</published>
+    <summary>《苏东坡传》读书笔记。读完全书算是对苏东坡一生有了个比较笼统但完整的了解。以前所知的东坡先生不过课本里几篇文章、几首诗词，民间几个故事、几道菜肴，而对其仕途、生活等知之甚少。《苏东坡传》比较细致的叙述了苏东坡的一生，作为诗人，作为臣子，作为百姓的立体而真实的一生。</summary>
+    <title>《苏东坡传》读书笔记</title>
+    <updated>2014-05-13T16:00:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Narsi</name>
+    </author>
+    <category term="书评" scheme="https://narsi.themars.top/categories/%E4%B9%A6%E8%AF%84/"/>
+    <category term="书评" scheme="https://narsi.themars.top/tags/%E4%B9%A6%E8%AF%84/"/>
+    <id>https://narsi.themars.top/2014/05/09/repo-baihuawenxueshi/</id>
+    <link href="https://narsi.themars.top/2014/05/09/repo-baihuawenxueshi/"/>
+    <published>2014-05-08T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="一"><a href="#一" class="headerlink" title="一"></a>一</h1><p>感觉不是一部很用心的书，当然序里也说明了是先被拿去出版了，后来再修订的，难免给人粗糙的感觉。</p>
+<h1 id="二"><a href="#二"]]>
+    </summary>
+    <title>《白话文学史》读书笔记</title>
+    <updated>2014-05-08T16:00:00.000Z</updated>
+  </entry>
+</feed>
