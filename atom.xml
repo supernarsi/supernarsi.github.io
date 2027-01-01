@@ -10,19 +10,7 @@
   <rights>All rights reserved 2027, Narsi</rights>
   <subtitle>叹隙中驹，石中火，梦中身</subtitle>
   <title>Narsi</title>
-  <updated>2026-12-31T16:00:00.000Z</updated>
-  <entry>
-    <author>
-      <name>Narsi</name>
-    </author>
-    <category term="杂文" scheme="https://narsi.themars.top/categories/%E6%9D%82%E6%96%87/"/>
-    <id>https://narsi.themars.top/2027/01/01/faraway/</id>
-    <link href="https://narsi.themars.top/2027/01/01/faraway/"/>
-    <published>2026-12-31T16:00:00.000Z</published>
-    <summary>爷爷去世已十五年有余，可近来我仍时常梦见他。</summary>
-    <title>远行</title>
-    <updated>2026-12-31T16:00:00.000Z</updated>
-  </entry>
+  <updated>2026-01-21T16:00:00.000Z</updated>
   <entry>
     <author>
       <name>Narsi</name>
@@ -270,5 +258,21 @@
     <summary>《苏东坡传》读书笔记。读完全书算是对苏东坡一生有了个比较笼统但完整的了解。以前所知的东坡先生不过课本里几篇文章、几首诗词，民间几个故事、几道菜肴，而对其仕途、生活等知之甚少。《苏东坡传》比较细致的叙述了苏东坡的一生，作为诗人，作为臣子，作为百姓的立体而真实的一生。</summary>
     <title>《苏东坡传》读书笔记</title>
     <updated>2014-05-13T16:00:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Narsi</name>
+    </author>
+    <category term="书评" scheme="https://narsi.themars.top/categories/%E4%B9%A6%E8%AF%84/"/>
+    <category term="书评" scheme="https://narsi.themars.top/tags/%E4%B9%A6%E8%AF%84/"/>
+    <id>https://narsi.themars.top/2014/05/09/repo-baihuawenxueshi/</id>
+    <link href="https://narsi.themars.top/2014/05/09/repo-baihuawenxueshi/"/>
+    <published>2014-05-08T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="一"><a href="#一" class="headerlink" title="一"></a>一</h1><p>感觉不是一部很用心的书，当然序里也说明了是先被拿去出版了，后来再修订的，难免给人粗糙的感觉。</p>
+<h1 id="二"><a href="#二"]]>
+    </summary>
+    <title>《白话文学史》读书笔记</title>
+    <updated>2014-05-08T16:00:00.000Z</updated>
   </entry>
 </feed>
